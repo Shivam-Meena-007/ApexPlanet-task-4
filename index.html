@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Notes</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>📝 Quick Notes</h1>
+        <p>Save your ideas instantly with Local Storage</p>
+    </header>
+
+    <div class="note-box">
+
+        <input
+            type="text"
+            id="title"
+            placeholder="Note Title">
+
+        <textarea
+            id="note"
+            placeholder="Write your note here..."></textarea>
+
+        <button id="addBtn">
+            Save Note
+        </button>
+
+    </div>
+
+    <div class="notes" id="notesContainer">
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
